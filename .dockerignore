@@ -14,3 +14,8 @@ vitest.config*.ts
 *.log
 .vscode/
 .idea/
+*.key
+.cosign/cosign.key
+*-report.json
+sbom-*.json
+trivy-*.json
