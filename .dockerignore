@@ -19,4 +19,3 @@ vitest.config*.ts
 *-report.json
 sbom-*.json
 trivy-*.json
-.semgrepignore
